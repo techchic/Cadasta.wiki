@@ -1,0 +1,17 @@
+I will divide this into two sections;
+a)How land information is shared in the rural parts of Kenya.I chose rural Kenya because Land issues have been the cause of much violent conflict throughout Kenya’s colonial and postcolonial history,and from here we can get how the rural community have been sharing land information.Most of the villagers are uneducated,so they find they find what works for them to share their land information and issues
+
+* One major way they have been doing that is through the village elder,since most ovillagers are in a polygamous families and land is usually passed down from one to next.So during this process when land is being passed down,a village elder is usually involved in the process.This elder acts as a witness of the whole process.In any case dispute arises on the ownership of this land the elder is called to help resolve the confict.
+
+* The other form of communication is using chiefs.A chief in the village is like the legal officer,so he is trusted to handle all legal issues in the village ,on behalf of the government of Kenya this includes land issues.In Case there is any information about land that needs to be put across,a chief will be consulted and asked to help announce the information.
+
+* The other ways land information is shared in the village is through the grapevine.This happens especially in times of violence,when one community is planning to attack another community so that they can grab their land.Rumour will surface about such attacks,so as to instill fear or maybe just “prepare” the other community about the oncoming attacks on them
+
+b)This second section I will share how the modern community share information on land.These are community of mostly educated people in Kenya.They still have land issues and need a platform to share this information.
+
+**Non Governmental Organisations** - These are organisations established to create an institutional mechanism to advocate for enabling land laws policies in order to ensure secure and equitable access to land and natural resources. These NGOs have helped to  Contribute  to constitution review process by ensuring the firm inclusion of principles and provisions on land, property, environment and natural resources in Constitution of Kenya.
+
+
+**Lobby groups**- They have been  widely consulted to ensure that provisions were made that had direct relevance on the lives of millions of women, pastoralists, hunter -gatherers, squatters and Internally Displaced Persons, informal sector residents and traders (hawkers), fisher folks, people living with HIV/AIDS and those living with disabilities. [Read More](http://www.standardmedia.co.ke/article/2000164894/kenyan-lobby-group-worries-over-delayed-land-law). This method sometimes has been used by individuals that want to take advantage of the citizens.They do this by masquerading as land lobbyist then in return take the poor people's lands. [Read more...](http://www.the-star.co.ke/news/2015/09/17/president-warns-uhuru-mashinani-lobby-group-over-land-fraud_c1207288)
+
+**Blogs**:Information on lands have been shared on blogs,they usually have information about lands that other people might find useful.However sometimes the bloggers might give misconstrued information to their readers.
